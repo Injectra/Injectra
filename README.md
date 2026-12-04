@@ -2,6 +2,8 @@
 
 [Русский](README.ru.md)
 
+![Injectra — dependency injection container for Swift](Media/injectra-readme-banner.png)
+
 Injectra is a synchronous dependency injection container for Swift 6. Register factories for protocols or concrete types, control how long services live, and assemble your app’s dependencies in one place. The container supports concurrent resolution and reports dependency cycles within a single container.
 
 **Requirements** — Swift 6.0 or later and iOS 17.5 or later. The Swift package also supports macOS 15 and later.
