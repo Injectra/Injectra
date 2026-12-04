@@ -1,12 +1,54 @@
-# Injectra
+<p align="center">
+  <img src="Media/injectra-logo.png" width="128" alt="Injectra logo" />
+</p>
 
-[Русский](README.ru.md)
+<h1 align="center">Injectra</h1>
 
-![Injectra — dependency injection container for Swift](Media/injectra-readme-banner.png)
+<p align="center">
+  <strong>Dependency Injection Container for Swift</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Swift-6.0%2B-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 6.0+" />
+  <img src="https://img.shields.io/badge/iOS-17.5%2B-24292f?style=flat-square&logo=apple&logoColor=white" alt="iOS 17.5+" />
+  <img src="https://img.shields.io/badge/macOS-15%2B-24292f?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+" />
+  <img src="https://img.shields.io/badge/SwiftPM-supported-F05138?style=flat-square" alt="Swift Package Manager supported" />
+</p>
+
+<p align="center">
+  English · <a href="README.ru.md">Русский</a>
+</p>
 
 Injectra is a synchronous dependency injection container for Swift 6. Register factories for protocols or concrete types, control how long services live, and assemble your app’s dependencies in one place. The container supports concurrent resolution and reports dependency cycles within a single container.
 
-**Requirements** — Swift 6.0 or later and iOS 17.5 or later. The Swift package also supports macOS 15 and later.
+## Features
+
+- **Type-safe registration and resolution** — register factories for protocols and concrete types.
+- **Service lifetimes** — choose between transient and container scopes.
+- **Concurrent resolution** — independent factories can run concurrently.
+- **Cycle detection** — reports dependency cycles within a single container.
+- **Modular assemblies** — organize registrations using `ContainerAssembly` and `ContainerAssembler`.
+- **Property wrappers** — `@Injected` and `@OptionalInjected`.
+- **Named registrations** — register multiple implementations of the same type.
+- **Container freezing** — prevent registration changes after configuration.
+
+## Requirements
+
+| Platform or tool | Minimum version |
+| --- | --- |
+| Swift | 6.0 |
+| iOS | 17.5 |
+| macOS | 15 |
+
+## Contents
+
+- [Installation](#installation)
+- [Quick start](#quick-start)
+- [Service lifetime and names](#service-lifetime-and-names)
+- [Assemble the app’s dependencies](#assemble-the-apps-dependencies)
+- [Property wrappers and optional dependencies](#property-wrappers-and-optional-dependencies)
+- [Concurrency](#concurrency)
+- [API reference and tests](#api-reference-and-tests)
 
 ## Installation
 
